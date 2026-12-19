@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <meta name="author" content="Gordey_ap01">
+  <title>Главпрод — бизнес на одной карте · Gordey_ap01</title>
+  <meta name="description" content="Пройдите путь от описания компании до записи клиента. Посмотрите, как Главпрод связывает сайт, карты, соцсети и CRM на примере вымышленной химчистки «Пена».">
+  <meta property="og:title" content="Главпрод — бизнес на одной карте">
+  <meta property="og:description" content="Интерактивная презентация от Gordey_ap01. Восемь экранов и короткое видео.">
+  <meta property="og:image" content="https://gordey-ap01.github.io/glavprod-showcase/overview.jpg">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="showcase.css">
+  <script defer src="showcase.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4q0-2 2-1l13 8q1.5 1 0 2L8 21q-2 1-2-1z"/></symbol>
+    <symbol id="stop" viewBox="0 0 24 24"><path stroke-width="3.6" d="M8 5v14m8-14v14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  </svg>
+  <main>
+    <section class="hero" id="map" aria-labelledby="headline">
+      <canvas aria-hidden="true"></canvas>
+      <header class="wrap">
+        <a href="#map" class="brand"><img width="42" height="42" alt="" src="mark.svg">Главпрод</a>
+        <span class="author">Gordey_ap01</span>
+        <nav aria-label="Презентация">
+          <a href="#tour">Как работает</a>
+          <button data-play>Видеообзор</button>
+        </nav>
+        <button id="motion" class="round" aria-label="Остановить движение" title="Остановить движение"><svg><use href="#stop"/></svg></button>
+      </header>
+      <div class="wrap stage">
+        <div class="intro">
+          <div class="kicker"><i></i>Интерактивный обзор</div>
+          <h1 id="headline">Ваш бизнес<br><em>на одной карте</em></h1>
+          <p>Опишите компанию. Главпрод соберёт сайт, подготовит профили для соцсетей и&nbsp;поможет довести заявку до&nbsp;записи в&nbsp;CRM.</p>
+          <div class="actions">
+            <a class="cta" href="#tour">Пройти по шагам <svg><use href="#arrow"/></svg></a>
+            <button data-play><span class="round"><svg><use href="#play"/></svg></span> Смотреть видео</button>
+          </div>
+        </div>
+        <div class="space" role="group" aria-label="Выберите раздел на карте">
+          <svg class="orbits" aria-hidden="true" viewBox="0 0 700 620" fill="none">
+            <defs>
+              <linearGradient id="ring" x2="1" y2=".6">
+                <stop stop-color="#60fdd9"/><stop offset=".42" stop-color="#76baff"/><stop offset=".73" stop-color="#c780ff"/><stop offset="1" stop-color="#ffbb82"/>
+              </linearGradient>
+            </defs>
+            <g stroke="url(#ring)" transform="rotate(-16 350 310)">
+              <ellipse cx="350" cy="310" rx="336" ry="206" opacity=".58"/>
+              <ellipse cx="350" cy="310" rx="325" ry="194" opacity=".38" stroke-dasharray="2 7"/>
+              <ellipse cx="350" cy="310" rx="384" ry="245" opacity=".25"/>
+              <ellipse cx="350" cy="310" rx="165" ry="280" opacity=".36"/>
+              <ellipse cx="350" cy="310" rx="136" ry="254" opacity=".24" stroke-dasharray="3 7"/>
+            </g>
+            <ellipse cx="350" cy="310" rx="327" ry="95" transform="rotate(19 350 310)" stroke="url(#ring)" opacity=".37"/>
+            <g transform="rotate(-16 350 310)" fill="#d2ebff" class="sparks">
+              <circle cx="350" cy="104" r="3"/><circle cx="198" cy="494" r="3"/>
+              <circle cx="664" cy="237" r="3"/><circle cx="520" cy="162" r="2"/>
+              <circle cx="640" cy="465" r="2"/><circle cx="168" cy="95" r="2"/>
+            </g>
+          </svg>
+          <a href="#overview" class="core" aria-label="Открыть обзор карты"><img src="mark.svg" width="68" height="68" alt=""></a>
+          <a href="#site" class="planet site"><i></i><span>Сайт</span></a>
+          <a href="#maps" class="planet maps"><i></i><span>Карты</span></a>
+          <a href="#social" class="planet social"><i></i><span>Соцсети</span></a>
+          <a href="#crm" class="planet crm"><i></i><span>CRM</span></a>
+        </div>
+      </div>
+      <div class="wrap horizon">
+        <a href="#tour"><svg><use href="#arrow"/></svg>От описания до записи</a>
+        <span>Выберите объект на карте</span>
+      </div>
+    </section>
+    <section class="wrap tour" id="tour" aria-labelledby="tour-title">
+      <div class="kicker">Пример работы</div>
+      <h2 id="tour-title">Как это работает</h2>
+      <p class="lead">«Пена» — вымышленная выездная химчистка во Владивостоке. Проследите путь одной заявки на экранах Главпрода.</p>
+      <nav class="tabs" aria-label="Экраны Главпрода">
+        <a href="#overview" aria-current="step">Карта бизнеса</a>
+        <a href="#site">Сайт</a>
+        <a href="#maps">Карты</a>
+        <a href="#social">Соцсети</a>
+        <a href="#content">Контент</a>
+        <a href="#posts">Кросспостинг</a>
+        <a href="#crm">CRM</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <div class="spread">
+        <button class="screen" aria-label="Увеличить снимок экрана">
+          <img width="1440" height="1024" src="overview.jpg" alt="Карта бизнеса компании «Пена»">
+          <span class="round"><svg><use href="#expand"/></svg></span>
+        </button>
+        <div class="explain">
+          <div aria-live="polite" aria-atomic="true">
+            <div class="count">01 / 08</div>
+            <h3>Одно описание для всех площадок</h3>
+            <p>«Чистим диваны и кресла на дому во Владивостоке. Работаем ежедневно с 9 до 19». Из этих двух фраз Главпрод собирает первый комплект материалов. На карте видны связи между разделами.</p>
+          </div>
+          <div class="paging">
+            <button class="round" id="prev" aria-label="Предыдущий шаг"><svg><use href="#arrow"/></svg></button>
+            <button class="round" id="next" aria-label="Следующий шаг"><svg><use href="#arrow"/></svg></button>
+            <a href="#map">К карте ↑</a>
+          </div>
+        </div>
+      </div>
+      <noscript>Для переключения экранов включите JavaScript. <a href="flight.mp4">Открыть видео</a></noscript>
+    </section>
+  </main>
+  <footer class="wrap">
+    <b>Главпрод · Gordey_ap01</b>
+    <span>Публичная демонстрация на вымышленных данных</span>
+  </footer>
+  <dialog aria-label="Просмотр презентации">
+    <form method="dialog"><button class="round" aria-label="Закрыть"><svg><use href="#close"/></svg></button></form>
+    <video hidden preload="none" controls playsinline poster="overview.jpg" aria-label="Переходы с карты на сайт, карты, в соцсети и CRM. Видео без звука." src="flight.mp4"></video>
+    <div hidden class="zoom"><img alt=""></div>
+  </dialog>
+</body>
+</html>
