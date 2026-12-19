@@ -34,6 +34,7 @@ header nav { margin-left:auto; gap:36px; font-weight:500; color:#e1e9fa }
 }
 .round { display:grid; place-items:center; width:46px; height:46px; border-radius:50% }
 #motion { margin-left:36px }
+#motion:disabled { opacity:.64; cursor:default }
 #motion svg, .actions button svg { width:16px; height:16px }
 .stage { display:grid; grid-template-columns:46% 54%; align-items:center; flex:1; padding-block:28px 40px }
 .intro { z-index:1; pointer-events:none }
@@ -111,7 +112,7 @@ html:has(dialog[open]) { overflow:hidden }
 @media (hover:hover) {
   header nav :is(a,button):hover,.horizon a:hover,.paging a:hover,.tabs a:not([aria-current]):hover,.actions button:hover { color:var(--peach) }
   .round:hover,.core:hover,.cta:hover { filter:brightness(1.17) }
-  .planet:hover i { scale:1.12 }
+  body:not(.paused) .planet:hover i { scale:1.12 }
 }
 @media (prefers-reduced-motion:no-preference) {
   body:not(.paused) :is(.planet i,.cta,.round) { transition:filter .25s,scale .25s }

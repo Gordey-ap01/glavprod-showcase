@@ -35,6 +35,7 @@ const steps = {
     'Запись на выезд к клиенту и история заявки']
 };
 let index = 0;
+let manualPause = false;
 let moving = !reduced.matches;
 const behavior = () => moving ? 'smooth' : 'instant';
 function select(i) {
@@ -55,6 +56,7 @@ function select(i) {
 function navigate(hash,flight=false) {
   if(hash==='#map' || !hash) {
     hero.scrollIntoView({behavior:behavior()});
+    one('.core').focus({preventScroll:true});
     return;
   }
   const i = tabs.findIndex(t=>t.hash===hash);
@@ -199,13 +201,14 @@ function animate() {
     frame=requestAnimationFrame(tick);
   }
 }
-function setMotion(value) {
-  moving=value;
-  motion.title=value?'Остановить движение':'Включить движение';
+function updateMotion() {
+  moving=!manualPause && !reduced.matches;
+  motion.disabled=reduced.matches;
+  motion.title=reduced.matches?'Движение отключено в системе':moving?'Остановить движение':'Включить движение';
   motion.setAttribute('aria-label',motion.title);
-  motion.querySelector('use').setAttribute('href',value?'#stop':'#play');
-  document.body.classList.toggle('paused',!value);
-  if(!value) {
+  motion.querySelector('use').setAttribute('href',moving?'#stop':'#play');
+  document.body.classList.toggle('paused',!moving);
+  if(!moving) {
     one('.arrival')?.remove();
     pointer=null;
     speedX=speedY=0;
@@ -227,10 +230,10 @@ hero.onpointermove=e=>{
 };
 hero.onpointerleave=()=>{pointer=null;};
 window.addEventListener('scroll',()=>{pointer=null;},{passive:true});
-motion.onclick=()=>setMotion(!moving);
-reduced.addEventListener('change',()=>setMotion(!reduced.matches));
+motion.onclick=()=>{ manualPause=!manualPause; updateMotion(); };
+reduced.addEventListener('change',updateMotion);
 document.addEventListener('visibilitychange',animate);
 new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;animate();}).observe(hero);
 new ResizeObserver(resize).observe(hero);
 resize();
-setMotion(moving);
+updateMotion();
