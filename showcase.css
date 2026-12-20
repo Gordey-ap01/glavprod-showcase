@@ -103,7 +103,12 @@ h3 { font-weight:580; font-size:clamp(30px,2.9vw,48px); line-height:1.1; margin:
 .paging { margin-top:32px; gap:12px }
 #prev svg { rotate:180deg }
 .paging a { color:var(--muted); margin-left:10px }
-footer { justify-content:space-between; font-size:14px; color:var(--muted); gap:10px; padding:30px 0; border-top:1px solid #cadfff25 }
+footer { flex-wrap:wrap; justify-content:space-between; font-size:14px; color:var(--muted); gap:16px; padding:32px 0; border-top:1px solid #cadfff25 }
+footer div { display:flex; gap:10px 24px; flex-wrap:wrap; align-items:center; justify-content:center }
+footer small { width:100%; font-size:13px }
+footer .contact { color:var(--peach); font-size:16px; font-weight:550 }
+footer a { padding-block:9px }
+footer a:hover { text-decoration:underline; text-underline-offset:4px }
 dialog { width:fit-content; padding:0; border:0; background:none; max-width:98vw; max-height:98dvh; overflow:visible }
 dialog::backdrop { background:#030713ec; backdrop-filter:blur(16px) }
 dialog form { display:flex; justify-content:flex-end; padding:0 4px 8px }

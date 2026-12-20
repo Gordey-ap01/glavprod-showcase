@@ -1,6 +1,8 @@
 # Главпрод — бизнес на одной карте
 
-**Gordey_ap01** · [Открыть интерактивную презентацию](https://gordey-ap01.github.io/glavprod-showcase/)
+**Gordey_ap01** · [Открыть на гордейсайт.рф](https://xn--80afdeub4aqmm.xn--p1ai/glavprod/) · [Открыть на GitHub Pages](https://gordey-ap01.github.io/glavprod-showcase/)
+
+Контакты автора — [gordey.ap01@yandex.ru](mailto:gordey.ap01@yandex.ru) · [+7 909 862-29-98](tel:+79098622998)
 
 Посмотрите, как выездная химчистка «Пена» готовит сайт и профили, получает вопрос через MAX и назначает время выезда. Нажмите на объект на карте или выберите «Пройти по шагам». Снимки экранов можно увеличить. Для короткого знакомства подойдёт [видео переходов](https://gordey-ap01.github.io/glavprod-showcase/flight.mp4).
 

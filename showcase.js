@@ -54,6 +54,11 @@ function select(i) {
   screen.src = id+'.jpg';
 }
 function navigate(hash,flight=false) {
+  if(hash==='#contacts') {
+    one('#contacts').scrollIntoView({behavior:behavior()});
+    one('#contacts .contact a').focus({preventScroll:true});
+    return;
+  }
   if(hash==='#map' || !hash) {
     hero.scrollIntoView({behavior:behavior()});
     one('.core').focus({preventScroll:true});
